@@ -1,50 +1,62 @@
 {
-  "product": "BE_TOOL_FI",
-  "channel": "stable",
-  "generated": "2026-11-11T00:28:28Z",
-  "firmware": {
-    "version": "V2.7.263",
-    "vcode": 207263,
-    "size": 1504256,
-    "sha256": "a3e20c1111553b9e75880321fb78bad100ecc3e200c2f634db7d4a8aeb14f255",
-    "sig": "e027a7be9a1fec8716f2f686cdbf53c7c031209a3680b5499fea791fd1e9a05bdf10ec60e8436544e72470dcc4fdaeac1c51d71f02f7b8f5ecbfa2c7de4f8196",
-    "url": "https://raw.githubusercontent.com/fuadbastari/firmEsp32/main/be_tool_fi/BE_TOOL_FI_V2_7_263_PRODUKSI.bin",
-    "notes": "Firmware PRODUKSI: semua layar alat tampil native di APK 1.4.0 (menu, live data lengkap + grafik, proses tulis, perintah kontak OFF/ON), OLED mode Bluetooth, timing ECU tidak berubah",
-    "full": {
-      "url": "https://raw.githubusercontent.com/fuadbastari/firmEsp32/main/be_tool_fi/BE_TOOL_FI_V2_7_263_PRODUKSI_FULL.bin",
-      "size": 4194304,
-      "sha256": "ba139484f417833847027934f6750d66b25c2c999c5aacdc2ed113ab2ddbe7eb",
-      "sig": "e946ee1be7cafebf0328551daa088c6d059e9435d3584849eb791c2fa5c539c83b5eebd058580325cfd244de907eb14e5af59cd4a2aa2fe8a596aaa2bd85a4f2",
-      "produksi": true
-    }
-  },
   "news": [
     {
+      "date": "2026-11-11",
+      "sig": "b717a1233f17e6409583f03dbeaa786a9412af15602f48b36e9339e57e9626a74d2dcce6e9b36da3f23ac8a6ee0ce83c4594dbda68c6f54a66e33b70c0e01614",
       "id": "2026-11-11-01",
       "type": "fitur",
       "title": "Tampilan baru APK 1.4.0 + Firmware V2.7.263",
       "body": "Semua menu alat tampil rapi di HP, live data Honda semua nilai + grafik + label (aki mengisi, suhu normal, dll.), rekam & bagikan CSV, layar bisa diputar, bahasa Indonesia/English.",
-      "date": "2026-11-11",
-      "url": "",
-      "sig": "b717a1233f17e6409583f03dbeaa786a9412af15602f48b36e9339e57e9626a74d2dcce6e9b36da3f23ac8a6ee0ce83c4594dbda68c6f54a66e33b70c0e01614"
+      "url": ""
     },
     {
+      "date": "2026-11-10",
+      "sig": "ef70c1e47c28378e7aa56a0b85c2c08cf2b213f455d1b532d4c2748c1473ede6cd7aff28ed09318dc543419fe6b410a254ae26c8ac4890527e5e57a4ebd1f36e",
       "id": "2026-11-10-01",
       "type": "info",
       "title": "Selamat datang di BE TOOL FI",
       "body": "Notifikasi sudah aktif. Kamu akan diberi tahu saat ada versi baru aplikasi, firmware alat, fitur baru, atau perbaikan.",
-      "date": "2026-11-10",
-      "url": "",
-      "sig": "ef70c1e47c28378e7aa56a0b85c2c08cf2b213f455d1b532d4c2748c1473ede6cd7aff28ed09318dc543419fe6b410a254ae26c8ac4890527e5e57a4ebd1f36e"
+      "url": ""
     }
   ],
+  "product": "BE_TOOL_FI",
   "pc": {
-    "version": "1.0.0",
-    "vcode": 1,
+    "sig": "f1a42a7ae3d3b9454e5dd23336d3a6add9cc3589b31aad8fca15b2d4026339990e9e87191e86ab7f92a8e3dde7999141d2d145f51a3d93cc750fb96b5688ab5b",
+    "notes": "Aplikasi PC meja produksi: flash FULL + lisensi satu klik, online",
     "size": 15881009,
     "sha256": "c4879d24f2307d203506f6f4c0ca23f584076424a69679c3a9b04ae6c876e78f",
-    "sig": "f1a42a7ae3d3b9454e5dd23336d3a6add9cc3589b31aad8fca15b2d4026339990e9e87191e86ab7f92a8e3dde7999141d2d145f51a3d93cc750fb96b5688ab5b",
-    "url": "https://raw.githubusercontent.com/fuadbastari/firmEsp32/main/be_tool_fi/BE_TOOL_FI_PRODUKSI_1.0.0.exe",
-    "notes": "Aplikasi PC meja produksi: flash FULL + lisensi satu klik, online"
+    "version": "1.0.0",
+    "vcode": 1,
+    "url": "https://raw.githubusercontent.com/fuadbastari/firmEsp32/main/be_tool_fi/BE_TOOL_FI_PRODUKSI_1.0.0.exe"
+  },
+  "lib": {
+    "sig": "bdc66fce394dfc2b64c2f4e0434bad89a025269345c57cce8e6454f7b2c23f83205cf62e7c66a8621db34baef1e26e10b8f14ca6e986f077216ec829fcf625b7",
+    "xdfs": 408,
+    "bins": 2428,
+    "notes": "",
+    "folders": 229,
+    "size": 164644227,
+    "sha256": "d754da9b54cadcda73f733f1cc09c9dec46d8d766651d6945f3d2b933977c788",
+    "version": "2026-12-09",
+    "vcode": 2612092334,
+    "url": "https://drive.google.com/file/d/12Ki_HoPGR-S8kZ1Yzr7fSfMGy5Yl5fBp/view?usp=sharing"
+  },
+  "generated": "2026-12-09T16:35:05Z",
+  "channel": "stable",
+  "firmware": {
+    "sig": "e027a7be9a1fec8716f2f686cdbf53c7c031209a3680b5499fea791fd1e9a05bdf10ec60e8436544e72470dcc4fdaeac1c51d71f02f7b8f5ecbfa2c7de4f8196",
+    "notes": "Firmware PRODUKSI: semua layar alat tampil native di APK 1.4.0 (menu, live data lengkap + grafik, proses tulis, perintah kontak OFF/ON), OLED mode Bluetooth, timing ECU tidak berubah",
+    "size": 1504256,
+    "sha256": "a3e20c1111553b9e75880321fb78bad100ecc3e200c2f634db7d4a8aeb14f255",
+    "version": "V2.7.263",
+    "vcode": 207263,
+    "url": "https://raw.githubusercontent.com/fuadbastari/firmEsp32/main/be_tool_fi/BE_TOOL_FI_V2_7_263_PRODUKSI.bin",
+    "full": {
+      "sig": "e946ee1be7cafebf0328551daa088c6d059e9435d3584849eb791c2fa5c539c83b5eebd058580325cfd244de907eb14e5af59cd4a2aa2fe8a596aaa2bd85a4f2",
+      "size": 4194304,
+      "sha256": "ba139484f417833847027934f6750d66b25c2c999c5aacdc2ed113ab2ddbe7eb",
+      "produksi": true,
+      "url": "https://raw.githubusercontent.com/fuadbastari/firmEsp32/main/be_tool_fi/BE_TOOL_FI_V2_7_263_PRODUKSI_FULL.bin"
+    }
   }
 }
