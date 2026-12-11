@@ -41,22 +41,22 @@
     "vcode": 2612092334,
     "url": "https://drive.google.com/file/d/12Ki_HoPGR-S8kZ1Yzr7fSfMGy5Yl5fBp/view?usp=sharing"
   },
-  "generated": "2026-12-11T13:49:53Z",
+  "generated": "2026-12-11T14:01:23Z",
   "channel": "stable",
   "firmware": {
-    "sig": "e027a7be9a1fec8716f2f686cdbf53c7c031209a3680b5499fea791fd1e9a05bdf10ec60e8436544e72470dcc4fdaeac1c51d71f02f7b8f5ecbfa2c7de4f8196",
-    "notes": "Firmware PRODUKSI: semua layar alat tampil native di APK 1.4.0 (menu, live data lengkap + grafik, proses tulis, perintah kontak OFF/ON), OLED mode Bluetooth, timing ECU tidak berubah",
-    "size": 1504256,
-    "sha256": "a3e20c1111553b9e75880321fb78bad100ecc3e200c2f634db7d4a8aeb14f255",
-    "version": "V2.7.263",
-    "vcode": 207263,
-    "url": "https://raw.githubusercontent.com/fuadbastari/firmEsp32/main/be_tool_fi/BE_TOOL_FI_V2_7_263_PRODUKSI.bin",
+    "version": "V2.7.319",
+    "vcode": 207319,
+    "size": 1917920,
+    "sha256": "70c18b89af66a945e589807984eb4e36657a93a55c5463a16f16c0fee3a6ac80",
+    "sig": "d49c49c1412b1b9c9a7a4e6dd7d40c8194de875938b9c0ba8a50465e16861d7c84e87556455888a0715b0631527510d65177f151509d182afcf930fef84b74f3",
+    "url": "https://raw.githubusercontent.com/fuadbastari/firmEsp32/main/be_tool_fi/BE_TOOL_FI_V2_7_319_PRODUKSI.bin",
+    "notes": "",
     "full": {
-      "sig": "e946ee1be7cafebf0328551daa088c6d059e9435d3584849eb791c2fa5c539c83b5eebd058580325cfd244de907eb14e5af59cd4a2aa2fe8a596aaa2bd85a4f2",
+      "url": "https://raw.githubusercontent.com/fuadbastari/firmEsp32/main/be_tool_fi/BE_TOOL_FI_V2_7_319_PRODUKSI_FULL.bin",
       "size": 4194304,
-      "sha256": "ba139484f417833847027934f6750d66b25c2c999c5aacdc2ed113ab2ddbe7eb",
-      "produksi": true,
-      "url": "https://raw.githubusercontent.com/fuadbastari/firmEsp32/main/be_tool_fi/BE_TOOL_FI_V2_7_263_PRODUKSI_FULL.bin"
+      "sha256": "a88de97eb46bcf98ed8ed5c9fcfe385c9a019426195a818f7c28b9b6d7d04830",
+      "sig": "0b87afcdff6e03f522bf1b2ea9fc226108862177107eed0c50d215df45d6ddd0eafd96eeb529a62ea1124248ae750cfd0196235c392c222f958c463b7613a645",
+      "produksi": true
     }
   },
   "apk": {
