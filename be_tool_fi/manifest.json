@@ -41,7 +41,7 @@
     "vcode": 2612092334,
     "url": "https://drive.google.com/file/d/12Ki_HoPGR-S8kZ1Yzr7fSfMGy5Yl5fBp/view?usp=sharing"
   },
-  "generated": "2026-12-11T13:20:40Z",
+  "generated": "2026-12-11T13:29:41Z",
   "channel": "stable",
   "firmware": {
     "sig": "e027a7be9a1fec8716f2f686cdbf53c7c031209a3680b5499fea791fd1e9a05bdf10ec60e8436544e72470dcc4fdaeac1c51d71f02f7b8f5ecbfa2c7de4f8196",
@@ -66,6 +66,15 @@
     "sha256": "fcb86aef8cedd9f2634b276ead5b8ec851fefd4a289ec4b75741e8cb9e990266",
     "sig": "fa98a62e5c211cbb2c00b35d834563591ddddee4e89c51c83d7c1140d36cd790e151c9cd5cdf85175e81e3f20a571abf0e7cde8959eaae2f30265aaf1bbbffe7",
     "url": "https://raw.githubusercontent.com/fuadbastari/firmEsp32/main/be_tool_fi/BE_TOOL_FI_APK_1.27.1.apk",
+    "notes": ""
+  },
+  "pcapp": {
+    "version": "1.9.1",
+    "vcode": 109001,
+    "size": 91196813,
+    "sha256": "21ddb565c480bba59384d6f124b940b16265a072a4aa55f0151a36e70a80cf71",
+    "sig": "dabc89120042088fb30faae253e065b43610baf06eb30a6504f62cdd570c5c42038216a5215a32574a67b4c9e3f7bf09f6e46e36c59d463253dfaa7531aa1e02",
+    "url": "https://github.com/fuadbastari/firmEsp32/releases/download/pc-1.9.1/BE_TOOL_FI_PC_Setup_1.9.1.exe",
     "notes": ""
   }
 }
