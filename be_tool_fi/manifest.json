@@ -21,13 +21,13 @@
   ],
   "product": "BE_TOOL_FI",
   "pc": {
-    "sig": "f1a42a7ae3d3b9454e5dd23336d3a6add9cc3589b31aad8fca15b2d4026339990e9e87191e86ab7f92a8e3dde7999141d2d145f51a3d93cc750fb96b5688ab5b",
-    "notes": "Aplikasi PC meja produksi: flash FULL + lisensi satu klik, online",
-    "size": 15881009,
-    "sha256": "c4879d24f2307d203506f6f4c0ca23f584076424a69679c3a9b04ae6c876e78f",
-    "version": "1.0.0",
-    "vcode": 1,
-    "url": "https://raw.githubusercontent.com/fuadbastari/firmEsp32/main/be_tool_fi/BE_TOOL_FI_PRODUKSI_1.0.0.exe"
+    "version": "1.2.3",
+    "vcode": 6,
+    "size": 16387922,
+    "sha256": "91086e38e3e8b5f4ead98de17a6f50f2a07ddd8634eaf24305c1e3a29481e62b",
+    "sig": "800ddb30423140ab5ef063cf040007c4cdad07fa41412d786ea96f738726426698384f95577ba11c29e2f43065a94e836d6429e895d5f0443f2c8e9b0180cfd4",
+    "url": "https://raw.githubusercontent.com/fuadbastari/firmEsp32/main/be_tool_fi/BE_TOOL_FI_PRODUKSI_1.2.3.exe",
+    "notes": ""
   },
   "lib": {
     "sig": "bdc66fce394dfc2b64c2f4e0434bad89a025269345c57cce8e6454f7b2c23f83205cf62e7c66a8621db34baef1e26e10b8f14ca6e986f077216ec829fcf625b7",
@@ -41,7 +41,7 @@
     "vcode": 2612092334,
     "url": "https://drive.google.com/file/d/12Ki_HoPGR-S8kZ1Yzr7fSfMGy5Yl5fBp/view?usp=sharing"
   },
-  "generated": "2026-12-11T13:29:41Z",
+  "generated": "2026-12-11T13:49:53Z",
   "channel": "stable",
   "firmware": {
     "sig": "e027a7be9a1fec8716f2f686cdbf53c7c031209a3680b5499fea791fd1e9a05bdf10ec60e8436544e72470dcc4fdaeac1c51d71f02f7b8f5ecbfa2c7de4f8196",
