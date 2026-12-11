@@ -41,7 +41,7 @@
     "vcode": 2612092334,
     "url": "https://drive.google.com/file/d/12Ki_HoPGR-S8kZ1Yzr7fSfMGy5Yl5fBp/view?usp=sharing"
   },
-  "generated": "2026-12-09T16:35:05Z",
+  "generated": "2026-12-11T08:40:45Z",
   "channel": "stable",
   "firmware": {
     "sig": "e027a7be9a1fec8716f2f686cdbf53c7c031209a3680b5499fea791fd1e9a05bdf10ec60e8436544e72470dcc4fdaeac1c51d71f02f7b8f5ecbfa2c7de4f8196",
@@ -58,5 +58,14 @@
       "produksi": true,
       "url": "https://raw.githubusercontent.com/fuadbastari/firmEsp32/main/be_tool_fi/BE_TOOL_FI_V2_7_263_PRODUKSI_FULL.bin"
     }
+  },
+  "apk": {
+    "version": "1.27.0",
+    "vcode": 48,
+    "size": 4866177,
+    "sha256": "a3b3429e3c0158f73b81ecfbfa5a9f6cc41cc1a7998ef22dfa5d698b7b7ac8cf",
+    "sig": "be6cdb0f9874b8a7631996f23f3152d5ff8eaca7577d0576a49e8e59fbcf9c99acd988282bcb3bbf84546e307d8057a5dbe51a82b8a7b44c8a10397acce5e04e",
+    "url": "https://raw.githubusercontent.com/fuadbastari/firmEsp32/main/be_tool_fi/BE_TOOL_FI_APK_1.27.0.apk",
+    "notes": ""
   }
 }
