@@ -41,7 +41,7 @@
     "vcode": 2612092334,
     "url": "https://drive.google.com/file/d/12Ki_HoPGR-S8kZ1Yzr7fSfMGy5Yl5fBp/view?usp=sharing"
   },
-  "generated": "2026-12-12T12:21:36Z",
+  "generated": "2026-12-12T12:22:12Z",
   "channel": "stable",
   "firmware": {
     "version": "V2.7.321",
@@ -60,12 +60,12 @@
     }
   },
   "apk": {
-    "version": "1.27.1",
-    "vcode": 49,
-    "size": 4866177,
-    "sha256": "fcb86aef8cedd9f2634b276ead5b8ec851fefd4a289ec4b75741e8cb9e990266",
-    "sig": "fa98a62e5c211cbb2c00b35d834563591ddddee4e89c51c83d7c1140d36cd790e151c9cd5cdf85175e81e3f20a571abf0e7cde8959eaae2f30265aaf1bbbffe7",
-    "url": "https://raw.githubusercontent.com/fuadbastari/firmEsp32/main/be_tool_fi/BE_TOOL_FI_APK_1.27.1.apk",
+    "version": "1.27.2",
+    "vcode": 50,
+    "size": 4882561,
+    "sha256": "812589a18ad74023d827aa224acb626a43bac77bab69e2ac565c90cc4348d31e",
+    "sig": "c5e22b46b9ff9f944e4ddb9da16dc575069ce32ed81bc26c76b23c63abc9ab7869eb49aac9932405f42b9ba4920c7f360e83918cc88a246a0ad73c3fd7c9acae",
+    "url": "https://raw.githubusercontent.com/fuadbastari/firmEsp32/main/be_tool_fi/BE_TOOL_FI_APK_1.27.2.apk",
     "notes": ""
   },
   "pcapp": {
