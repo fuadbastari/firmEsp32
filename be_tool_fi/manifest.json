@@ -41,7 +41,7 @@
     "vcode": 2612092334,
     "url": "https://drive.google.com/file/d/12Ki_HoPGR-S8kZ1Yzr7fSfMGy5Yl5fBp/view?usp=sharing"
   },
-  "generated": "2026-12-18T05:51:32Z",
+  "generated": "2026-12-18T05:52:01Z",
   "channel": "stable",
   "firmware": {
     "version": "V2.7.322",
@@ -69,12 +69,12 @@
     "notes": ""
   },
   "pcapp": {
-    "version": "1.9.4",
-    "vcode": 109004,
-    "size": 91539502,
-    "sha256": "85d59a6a37ea2b980159d12827f5ef05a7b03a547292fc8ec35c4fc661ac95a9",
-    "sig": "6dc1137ec533c2db3fc9a8b6addec8be1b8f03a19ca9aff3a05ada7626a160761e87a68730d4c2c134fd71b056f606bb7d35b984b24ae7e9aab516f9a15004b2",
-    "url": "https://github.com/fuadbastari/firmEsp32/releases/download/pc-1.9.4/BE_TOOL_FI_PC_Setup_1.9.4.exe",
+    "version": "1.10.8",
+    "vcode": 110008,
+    "size": 91937306,
+    "sha256": "2e20043e426177ac70a1efb7fe8e7ae2ee89808c701926d7098f0b00c86755a6",
+    "sig": "f5b73668f193c66d480399eb8bd290c6be6c003f0da13d7ffd011dda0880e9f27c7c7ff35bb70c188a3aef11763f63971eb8760c40975c22886a2f3be6694b8f",
+    "url": "https://github.com/fuadbastari/firmEsp32/releases/download/pc-1.10.8/BE_TOOL_FI_PC_Setup_1.10.8.exe",
     "notes": ""
   }
 }
