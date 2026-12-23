@@ -41,21 +41,21 @@
     "bins": 2455,
     "xdfs": 434
   },
-  "generated": "2026-12-18T06:40:17Z",
+  "generated": "2026-12-23T10:00:12Z",
   "channel": "stable",
   "firmware": {
-    "version": "V2.7.322",
-    "vcode": 207322,
-    "size": 1921360,
-    "sha256": "ee6756d2b570a3c3bd10ad95fb84fa8d6fdd8633ea506b27e7aeb85eb1f50083",
-    "sig": "d76e82d8a26eb375d230a09a5eb43e4db56374a5e1dc97eee3eb16433623014a0caec5d7dad08f845df1a07737d360ea452429de3f99f41d1d74cdf351b3c276",
-    "url": "https://raw.githubusercontent.com/fuadbastari/firmEsp32/main/be_tool_fi/BE_TOOL_FI_V2_7_322_PRODUKSI.bin",
+    "version": "V2.7.323",
+    "vcode": 207323,
+    "size": 1940240,
+    "sha256": "78d5cb479d9194aab890ece4c1fabfaa380b1563c7c8e71cc4e4464484e758ec",
+    "sig": "f4eb60901fd209cb99b2b796a873f222e3c7bf6c617fc8d90eb5761af44e42691ad1e6d7dfa7cee6ec3a20654026a39f563e061e7ea446dc5d9cbc948c13d440",
+    "url": "https://raw.githubusercontent.com/fuadbastari/firmEsp32/main/be_tool_fi/BE_TOOL_FI_V2_7_323_PRODUKSI.bin",
     "notes": "",
     "full": {
-      "url": "https://raw.githubusercontent.com/fuadbastari/firmEsp32/main/be_tool_fi/BE_TOOL_FI_V2_7_322_PRODUKSI_FULL.bin",
+      "url": "https://raw.githubusercontent.com/fuadbastari/firmEsp32/main/be_tool_fi/BE_TOOL_FI_V2_7_323_PRODUKSI_FULL.bin",
       "size": 4194304,
-      "sha256": "189d5f1a78616426f686f9851ae4218b07f28e846b49df034278792030d3200e",
-      "sig": "8d33480eb91f45a42eb2b9a9f96c0800b39f1fff020e0101e4eef53c3d7aed4865d9683cec13074cfa739b354078b76dd1e2b628f9b022e35894a222a6c3d98f",
+      "sha256": "f2e334e405b86a3682b41d2119df42d6d4f581fa064ff732ae7f7d9ca0f25353",
+      "sig": "d70b0e91e723254e43bbb1e421a548b7b0e969b947a785171ac9ce7edb28e2c76d8a5f9a34b26c931f30aa3a18c0beaf893ed034a07b88b0159d70d4c048ebab",
       "produksi": true
     }
   },
