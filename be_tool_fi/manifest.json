@@ -41,7 +41,7 @@
     "bins": 2455,
     "xdfs": 434
   },
-  "generated": "2026-12-24T21:49:17Z",
+  "generated": "2026-12-24T21:49:38Z",
   "channel": "stable",
   "firmware": {
     "version": "V2.7.324",
@@ -69,12 +69,12 @@
     "notes": ""
   },
   "pcapp": {
-    "version": "1.10.8",
-    "vcode": 110008,
-    "size": 91937306,
-    "sha256": "2e20043e426177ac70a1efb7fe8e7ae2ee89808c701926d7098f0b00c86755a6",
-    "sig": "f5b73668f193c66d480399eb8bd290c6be6c003f0da13d7ffd011dda0880e9f27c7c7ff35bb70c188a3aef11763f63971eb8760c40975c22886a2f3be6694b8f",
-    "url": "https://github.com/fuadbastari/firmEsp32/releases/download/pc-1.10.8/BE_TOOL_FI_PC_Setup_1.10.8.exe",
+    "version": "1.11.3",
+    "vcode": 111003,
+    "size": 92510841,
+    "sha256": "f8f54797cb37d953d17f73e00157bb079a65d753ba37b40ec3a8da3ff1f90eb6",
+    "sig": "5d2aaccefe84e865d63e8164f8002b650744c184261560ee97b0ea6de1d85c27106711077068dceae80b7dd24efee564e8bba14cd1b750eea1c4b83ddb0fbe36",
+    "url": "https://github.com/fuadbastari/firmEsp32/releases/download/pc-1.11.3/BE_TOOL_FI_PC_Setup_1.11.3.exe",
     "notes": ""
   }
 }
