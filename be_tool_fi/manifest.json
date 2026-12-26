@@ -41,7 +41,7 @@
     "bins": 2455,
     "xdfs": 434
   },
-  "generated": "2026-12-26T07:41:20Z",
+  "generated": "2026-12-26T07:42:15Z",
   "channel": "stable",
   "firmware": {
     "version": "V2.7.325",
@@ -60,12 +60,12 @@
     }
   },
   "apk": {
-    "version": "1.29.3",
-    "vcode": 65,
-    "size": 5108767,
-    "sha256": "df2ea9e5bce850ae3244b2b32ad174f0432a071111e9044a1112c53e41e6b0bf",
-    "sig": "8aa98f8930fb86910a4639b7d7f64de9bcecf0e56249f34a67452da2e88ee000312f457eb7d5ed776ebe7f6f4007af33e59931225bf1cb199fc58e3d28f6ddbc",
-    "url": "https://raw.githubusercontent.com/fuadbastari/firmEsp32/main/be_tool_fi/BE_TOOL_FI_APK_1.29.3.apk",
+    "version": "1.29.5",
+    "vcode": 67,
+    "size": 5141535,
+    "sha256": "949d21f25ce296a2997a8778cbea20bc72b11b67c3364aae8aeb5dd02aa671b3",
+    "sig": "6a750c8ccce906bb24c9444f60db9c8f63df1ca2ffa0bcf4dccfb3645d50fa6dd5147f6b357659543f91b5dcd4e9cb9f3847abfd290b43504d95d172bc96c915",
+    "url": "https://raw.githubusercontent.com/fuadbastari/firmEsp32/main/be_tool_fi/BE_TOOL_FI_APK_1.29.5.apk",
     "notes": ""
   },
   "pcapp": {
