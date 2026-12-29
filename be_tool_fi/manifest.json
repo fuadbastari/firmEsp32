@@ -41,21 +41,21 @@
     "bins": 2455,
     "xdfs": 434
   },
-  "generated": "2026-12-26T08:25:59Z",
+  "generated": "2026-12-29T14:22:51Z",
   "channel": "stable",
   "firmware": {
-    "version": "V2.7.325",
-    "vcode": 207325,
-    "size": 1958048,
-    "sha256": "9f335e6a3114ec9741fd8bfa3877d42f13eaaa34b2fa90cd41ac76f01456ee26",
-    "sig": "5c08410d2fddca014c8c68e518ffded213fcf455ecde941f7cff46b5c3e3c4abce62f76f50769ecdd861993c0f70f636c8a8c8515a621c61bf070bfa4ba71ece",
-    "url": "https://raw.githubusercontent.com/fuadbastari/firmEsp32/main/be_tool_fi/BE_TOOL_FI_V2_7_325_PRODUKSI.bin",
-    "notes": "",
+    "version": "V2.7.326",
+    "vcode": 207326,
+    "size": 1965296,
+    "sha256": "0ca837b4282ae7a4f306c00b468546af3785048fe74b17352094d701bcec4f72",
+    "sig": "39e5db55ba926ec9318b4ef4fab4af7ed00735fcf708bc26edf97582729958deab69701bc6be2bf8bb891a9b92d83770d48aeb13f1dacb445ff485af8b655a65",
+    "url": "https://raw.githubusercontent.com/fuadbastari/firmEsp32/main/be_tool_fi/BE_TOOL_FI_V2_7_326_PRODUKSI.bin",
+    "notes": "Yamaha siap remap",
     "full": {
-      "url": "https://raw.githubusercontent.com/fuadbastari/firmEsp32/main/be_tool_fi/BE_TOOL_FI_V2_7_325_PRODUKSI_FULL.bin",
+      "url": "https://raw.githubusercontent.com/fuadbastari/firmEsp32/main/be_tool_fi/BE_TOOL_FI_V2_7_326_PRODUKSI_FULL.bin",
       "size": 4194304,
-      "sha256": "a6fd3b8e0cb30a5436f52776ae9c0ec022ff5d50d5a75a28272a86640511ca35",
-      "sig": "29331c8dcc02d5e00194603df12fb17de5e5a1dac9038988fad0f1be2c6079367e7d036479b61706c39667f8f6cbd91635a059aeb1146ce95e8bddf7a78ca0f5",
+      "sha256": "6ffb73a7db7a349657e57247ba62f88cf19dc8a44c311f566b0e9b932292a54a",
+      "sig": "73c3a035d60dcbffd57c0f6fb37c270b4049311954992820ad75349f09e27d7b38a81ecc3d050e954028eb607c3418cc297997322ffb6913114bbe5b62cdb44b",
       "produksi": true
     }
   },
