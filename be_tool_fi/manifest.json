@@ -41,7 +41,7 @@
     "bins": 2455,
     "xdfs": 434
   },
-  "generated": "2026-12-29T14:22:51Z",
+  "generated": "2026-12-29T14:23:29Z",
   "channel": "stable",
   "firmware": {
     "version": "V2.7.326",
@@ -60,13 +60,13 @@
     }
   },
   "apk": {
-    "version": "1.29.5",
-    "vcode": 67,
-    "size": 5141535,
-    "sha256": "949d21f25ce296a2997a8778cbea20bc72b11b67c3364aae8aeb5dd02aa671b3",
-    "sig": "6a750c8ccce906bb24c9444f60db9c8f63df1ca2ffa0bcf4dccfb3645d50fa6dd5147f6b357659543f91b5dcd4e9cb9f3847abfd290b43504d95d172bc96c915",
-    "url": "https://raw.githubusercontent.com/fuadbastari/firmEsp32/main/be_tool_fi/BE_TOOL_FI_APK_1.29.5.apk",
-    "notes": ""
+    "version": "1.29.6",
+    "vcode": 68,
+    "size": 5194783,
+    "sha256": "4017dc690d93e707c77217c63e8c2606cb366a7b3296d00566f9bb3d4933872d",
+    "sig": "d023fb9cf765b91ae75155452998b9db000cba56f317df5747624122f847dbf79900d1eff3964b0205af21daafaf1dde0e822c2077d927a5a57d2b492368e076",
+    "url": "https://raw.githubusercontent.com/fuadbastari/firmEsp32/main/be_tool_fi/BE_TOOL_FI_APK_1.29.6.apk",
+    "notes": "Aplikasi: tampilan alat lebih rapi, PIN OUT MIO M3 125, MAPPING lebih jelas, saran LIVE lebih tepat."
   },
   "pcapp": {
     "version": "1.11.5",
