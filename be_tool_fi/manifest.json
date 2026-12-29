@@ -41,7 +41,7 @@
     "bins": 2455,
     "xdfs": 434
   },
-  "generated": "2026-12-29T14:23:29Z",
+  "generated": "2026-12-29T14:25:47Z",
   "channel": "stable",
   "firmware": {
     "version": "V2.7.326",
@@ -69,12 +69,12 @@
     "notes": "Aplikasi: tampilan alat lebih rapi, PIN OUT MIO M3 125, MAPPING lebih jelas, saran LIVE lebih tepat."
   },
   "pcapp": {
-    "version": "1.11.5",
-    "vcode": 111005,
-    "size": 92603209,
-    "sha256": "391eec7f5130f7b15a2d5e93bb04cda77df24bf6a8099caf6ae641efe8608d32",
-    "sig": "7bc433b74f6b419e35512c8a4dc1314d7bddbcdb283e0c792db3a81719559c219701df77a8a7e59772db94feba64720b49482dc1b8ca32a60fe6464c107309b6",
-    "url": "https://github.com/fuadbastari/firmEsp32/releases/download/pc-1.11.5/BE_TOOL_FI_PC_Setup_1.11.5.exe",
-    "notes": ""
+    "version": "1.11.6",
+    "vcode": 111006,
+    "size": 92770000,
+    "sha256": "b7b6228b0f7b561d06aa20a865af0e6169f1a828afc8eb3489f4f24ce1d934ae",
+    "sig": "a11d95143bd3350a0190694d47b94cdb661c9c36d289d15dfc9c557bcb667d9b80578e4bc2e7b5a361e1ccf17307762a06b0ffe4f06c323e78a3bc2bfd9d4de8",
+    "url": "https://github.com/fuadbastari/firmEsp32/releases/download/pc-1.11.6/BE_TOOL_FI_PC_Setup_1.11.6.exe",
+    "notes": "Tampilan alat lebih rapi, ketuk merek langsung ke menunya, PIN OUT MIO M3 125, MAPPING lebih jelas, saran LIVE lebih tepat."
   }
 }
