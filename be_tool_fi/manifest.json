@@ -30,18 +30,18 @@
     "notes": ""
   },
   "lib": {
-    "version": "2026-12-18",
-    "vcode": 2612181340,
-    "size": 165621704,
-    "sha256": "24df9fac6167162e56baf78a797d11d692782c88dfe1f4b5ef100192131e292e",
-    "sig": "cd08f6f235e7a314b3eefaeaab48e1e3c99184b631ddf9fce8ffb338889fd5c0c7f9167fcefc644701abd2507c802f1608591c0ea5e5f70f830d992289f47d4d",
-    "url": "https://drive.google.com/file/d/1oem6VyQcnFExZyOj28Pl1JqqqKw6N4x1/view?usp=sharing",
-    "notes": "Library + 26 ECU Yamaha",
-    "folders": 255,
-    "bins": 2455,
-    "xdfs": 434
+    "version": "2026-12-29",
+    "vcode": 2612292133,
+    "size": 169083472,
+    "sha256": "0ead23ee8c27828957accc7157657311abf48cb3993abdc7886648f85128be9e",
+    "sig": "b1cfeda7a140b96cd321aa163e733ac0ed613f6be22a32b3f232f461ae8ef2cd09b68caee7de30e04f95875ab33122018b669c709fe356c3cbdfebfcae93cded",
+    "url": "https://drive.google.com/file/d/1EBMhikA0MzHNwSON_ipsfSyHKGXlRlnJ/view?usp=sharing",
+    "notes": "",
+    "folders": 296,
+    "bins": 2502,
+    "xdfs": 481
   },
-  "generated": "2026-12-29T14:25:47Z",
+  "generated": "2026-12-29T14:33:07Z",
   "channel": "stable",
   "firmware": {
     "version": "V2.7.326",
